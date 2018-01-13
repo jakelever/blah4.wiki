@@ -1,1 +1,1 @@
-Welcome to the blah4 wiki!
+Welcome to the Literature-based Knowledge Discovery with Relations wiki!
